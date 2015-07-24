@@ -1,0 +1,1 @@
+This section will introduce how to use arachadmin to curate publications (papers) containing descriptions of behavior.  Although currently used to curate descriptions of spider behavior, nothing, apart from the name, is specific to behavior of spiders.

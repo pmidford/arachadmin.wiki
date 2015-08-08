@@ -1,6 +1,6 @@
 Pending a full schema diagram, the arachadmin database is documented here.
 
-* author
+* [author](https://github.com/pmidford/arachadmin/wiki/author-table)
 * author_merge
 * authority
 * authorship

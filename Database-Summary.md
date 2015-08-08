@@ -6,7 +6,7 @@ Pending a full schema diagram, the arachadmin database is documented here.
 * [authority](https://github.com/pmidford/arachadmin/wiki/authority-table)
 * [authorship](https://github.com/pmidford/arachadmin/wiki/authorship-table)
 * [claim](https://github.com/pmidford/arachadmin/wiki/claim-table)
-* [domain](https://github.com/pmidford/arachadmin/wiki/domain-table)
+* [domain](https://github.com/pmidford/arachadmin/wiki/Domain-Table)
 * [evidence_code](https://github.com/pmidford/arachadmin/wiki/evidence_code-table)
 * [individual](https://github.com/pmidford/arachadmin/wiki/individual-table)
 * [individual2narrative](https://github.com/pmidford/arachadmin/wiki/individual2narrative-table)

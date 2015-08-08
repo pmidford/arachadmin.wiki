@@ -1,0 +1,31 @@
+Pending a full schema diagram, the arachadmin database is documented here.
+
+* author
+* author_merge
+* authority
+* authorship
+* claim
+* domain
+* evidence_code
+* individual
+* individual2narrative
+* narrative
+* ontology_processing
+* ontology_source
+* participant
+* participant2claim
+* participant_element
+* participant_link
+* participant_type
+* pelement2individual
+* pelement2term
+* property
+* publication
+* publication_curation
+* synonym
+* taxon
+* taxonomy_authority
+* term
+* term_synonym
+* term_usage
+* uidset

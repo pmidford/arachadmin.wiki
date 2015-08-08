@@ -1,8 +1,8 @@
 Pending a full schema diagram, the arachadmin database is documented here.
 
 * [author](https://github.com/pmidford/arachadmin/wiki/author-table)
-* author_merge
-* authority
+* [author_merge](https://github.com/pmidford/arachadmin/wiki/author_merge-table)
+* [authority](https://github.com/pmidford/arachadmin/wiki/authority-table)
 * authorship
 * claim
 * domain

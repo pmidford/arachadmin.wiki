@@ -1,4 +1,6 @@
-The author currently has 875 entries.
+This table is a very basic implementation of author names.  It isn't currently used in the owl backend or web pages, but provides a way to hold and merge name variants of an author (c.f., `author_merge`)
+
+The `author` table currently has 875 entries.
 
 Field | Type | Null | Key | Default | Extra
 ------|------|------|-----|---------|-------

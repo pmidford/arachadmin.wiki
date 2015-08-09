@@ -1,7 +1,7 @@
 ## Introduction
 Pending a full schema diagram, the arachadmin database is documented here.  Each table is documented on its own wiki page.  The page includes a description, a breakdown of the columns, and a snapshot count (which may not be completely current) of the number of rows.  Not every table is currently populated - some are leftover experiments that haven't been removed yet, others support features that aren't fully implemented yet (e.g., the `evidence_codes` table).
 
-Note that all tables use an integer id column as their primary index (even when unique global identifiers, such as URI's are available).  This is a requirement of the web2py platform for the arachadmin application.
+Note that all tables use an integer id column as their primary index (even when unique global identifiers, such as URI's are available).  This is a requirement of the web2py platform used for the arachadmin application.
 
 ## List of Tables
 * [author](https://github.com/pmidford/arachadmin/wiki/author-table)

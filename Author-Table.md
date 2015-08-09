@@ -10,3 +10,5 @@ given_names  | varchar(63)  | YES  |     | NULL    |
 assigned_id  | varchar(512) | YES  |     | NULL    |                
 generated_id | varchar(512) | YES  |     | NULL    |                
 merge_set    | int(11)      | YES  | MUL | NULL    |                
+
+Last update 9 August 2015

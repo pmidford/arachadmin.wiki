@@ -4,4 +4,4 @@ The arachadmin documentation contains three parts:
 2. A page reference (coming)
 3. Internals 
   * [Database](https://github.com/pmidford/arachadmin/wiki/Database-Summary) (in progress)
-  * [Implementation]
+  * [Implementation](https://github.com/pmidford/arachadmin/wiki/Implementation-Notes) (in progress)

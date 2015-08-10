@@ -1,4 +1,6 @@
-claim table has 40 rows
+This table holds statements about behavior (the core data for this database).  This is called claim, rather than assertion or statement to avoid confusion with similar terminology in OWL, particularly since a single claim is usually the equivalent of a dozen or more OWL assertions or RDF triples.
+
+The `claim` table currently has 40 rows.
 
 Field | Type | Null | Default | Comments
 ----------------------|--------------|-----|---------|----------------

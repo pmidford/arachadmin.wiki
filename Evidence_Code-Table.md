@@ -1,4 +1,4 @@
-The `evidence_code` table zero rows.  This implementation is probably obsolete
+The `evidence_code` table has zero rows.  This implementation is probably obsolete, as it uses OBO-based identifiers instead of URI's.
 
 Field     | Type         | Null | Default | Extra
 ----------|--------------|------|---------|----------------

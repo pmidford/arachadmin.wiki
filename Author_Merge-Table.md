@@ -2,9 +2,8 @@ This table implements a many-to-one relation among author names.  If multiple na
 
 The table `author_merge` currently has 0 rows.  There is a tool for populating it, but it needs further testing.
 
-Field     | Type    | Null | Key | Default | Comment         
-------------|---------|------|-----|---------|----------------
+Field     | Type    | Null | Default | Comment         
+------------|---------|------|-----|--------------
 id        | int | NO   | NULL    | primary key, auto increments 
 preferred | int | YES  | NULL    | foreign key to `author_table`
 
-This page updated 9 August 2015

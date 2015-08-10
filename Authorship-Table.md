@@ -4,7 +4,7 @@ The `authorship` table has 0 rows.  It has been filled in previous versions, and
 
 Field       | Type    | Null | Default | Extra
 ------------|---------|------|---------|----------------
-id          | int(11) | NO   | NULL    | primary key, auto increments
-publication | int(11) | YES  | NULL    | foreign key to `publication` table
-author      | int(11) | YES  | NULL    | foreign key to `author` table
-position    | int(11) | YES  | NULL    | where the author appears in the list of authors
+id          | int | NO   | NULL    | primary key, auto increments
+publication | int | YES  | NULL    | foreign key to `publication` table
+author      | int | YES  | NULL    | foreign key to `author` table
+position    | int | YES  | NULL    | where the author appears in the list of authors

@@ -4,5 +4,5 @@ The `ontology_processing` table currently has 3 rows.
 
 Field     | Type         | Null | Default | Comments
 ----------|--------------|------|---------|----------------
-id        | int(11)      | NO   | NULL    | primary key, auto increments 
+id        | int      | NO   | NULL    | primary key, auto increments 
 type_name | varchar(512) | YES  | NULL    |

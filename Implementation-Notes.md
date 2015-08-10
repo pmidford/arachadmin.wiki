@@ -1,0 +1,1 @@
+Arachadmin is implemented in python using the web2py framework.  As such it requires python 2, and has only been tested with 2.7.x versions.

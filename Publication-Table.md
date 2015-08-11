@@ -1,4 +1,4 @@
-This table holds basic citation information for publications in the database.  Note that inclusion in the database does not, by itself reflect the status of any curation activity beyond having the citation information entered (see []
+This table holds basic citation information for publications in the database.  Note that inclusion in the database does not, by itself reflect the status of any curation activity beyond having the citation information entered (see [https://github.com/pmidford/arachadmin/wiki/publication_curation-table](Publication Curation Table)
 
 The `publication` table currently has 566 rows.
 

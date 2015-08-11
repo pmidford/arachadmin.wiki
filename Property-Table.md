@@ -2,11 +2,11 @@ This table holds OWL properties (data, object, and annotation) loaded from suppo
 
 The `property` currently has 546 rows.
 
-Field        | Type         | Null | Key | Default | Extra          |
-+--------------+--------------+------+-----+---------+----------------+
-| id           | int(11)      | NO   | PRI | NULL    | primary key, auto_increments
-| source_id    | varchar(256) | YES  |     | NULL    | uri from source ontology
-| authority    | int(11)      | YES  | MUL | NULL    | inherited from source ontology???
-| label        | varchar(64)  | YES  |     | NULL    | rdf:label from source ontology
-| generated_id | varchar(64)  | YES  |     | NULL    |                |
-| comment      | varchar(512) | YES  |     | NULL    |                |
+Field        | Type         | Null |Default | Comments
+-------------|--------------|------|--------|-------------------------
+id           | int          | NO   | NULL   | primary key, auto_increments
+source_id    | varchar(256) | YES  | NULL   | uri from source ontology
+authority    | int          | YES  | NULL   | foreign key to `authority` table; inherited from source ontology?
+label        | varchar(64)  | YES  | NULL   | rdf:label from source ontology
+generated_id | varchar(64)  | YES  | NULL   | Not currently used
+comment      | varchar(512) | YES  | NULL   | rdf:comment from source ontology

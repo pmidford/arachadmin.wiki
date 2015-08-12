@@ -1,4 +1,4 @@
-This is leftover from an earlier representation of claims and is obsolete.
+This table is leftover from an earlier representation of claims and is obsolete.
 
 The `term_usage` table has 6 rows.
 

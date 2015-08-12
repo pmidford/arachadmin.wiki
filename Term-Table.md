@@ -1,4 +1,4 @@
-This table contains rows that represent class terms loaded from source ontologies.
+This table holds rows that represent class terms (e.g., spider, legI, not individuals).  These are mostly loaded from source ontologies.
 
 The `term` table contains 132245 rows.
 

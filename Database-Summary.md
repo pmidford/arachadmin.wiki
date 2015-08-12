@@ -33,5 +33,3 @@ Note that all tables use an integer id column as their primary index (even when 
 * [term_synonym](https://github.com/pmidford/arachadmin/wiki/term_synonyms-table)
 * [term_usage](https://github.com/pmidford/arachadmin/wiki/term_usage-table)
 * [uidset](https://github.com/pmidford/arachadmin/wiki/uidset-table)
-
-This page last updated 9 August 2015
